@@ -1,0 +1,12 @@
+[local]
+localhost ansible_connection=local
+
+---
+- name: Message Playbook
+  hosts: local
+  gather_facts: no
+
+  tasks:
+    - name: Print Hello Message
+      debug:
+        msg: "Hello from Ansible"
